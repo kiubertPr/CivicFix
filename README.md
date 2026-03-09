@@ -1,3 +1,7 @@
+![Frontend](https://img.shields.io/badge/frontend-react-blue)
+![Backend](https://img.shields.io/badge/backend-springboot-green)
+![Database](https://img.shields.io/badge/database-postgresql-blue)
+
 # CivicFix
 
 CivicFix is a platform that allows citizens to report urban issues 
