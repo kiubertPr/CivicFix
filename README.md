@@ -11,11 +11,7 @@ The goal is to improve communication between citizens and local administration.
 
 ## Live Demo
 
-Frontend:
-https://civicfix-frontend-mu.vercel.app
-
-Backend API:
-https://civicfix-backend-psor.onrender.com
+https://civicfix.kiubert.es
 
 ## Architecture
 
@@ -48,8 +44,7 @@ Backend
 - PostgreSQL
 
 Infrastructure
-- Render (backend)
-- Vercel (frontend)
+- AWS
 - Cloudinary (image storage)
 - MapBox (Maps)
 
